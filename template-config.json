@@ -11,7 +11,7 @@
         "restartPolicyMaxRetries": 10
       },
       "source": {
-        "image": "outlinewiki/outline:1.14.0"
+        "image": "outlinewiki/outline:1.14.1"
       },
       "networking": {
         "serviceDomains": {
